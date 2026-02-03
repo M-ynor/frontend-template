@@ -1,0 +1,1 @@
+{"root":["./src/vite-env.d.ts","./src/api/client/api-client.ts","./src/api/client/interceptors.ts","./src/api/endpoints/base-paths.ts","./src/api/endpoints/index.ts","./src/config/fonts.ts","./src/config/server.ts","./src/storage/auth-store.ts","./src/storage/token-store.ts","./src/app.tsx","./src/main.tsx"],"errors":true,"version":"5.9.3"}
